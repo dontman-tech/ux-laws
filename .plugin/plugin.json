@@ -1,0 +1,22 @@
+{
+  "name": "ux-laws",
+  "version": "1.0.0",
+  "description": "Apply five UX and product-engineering laws (Hick, Postel, Tesler, Goal Gradient, Doherty) during design, implementation, and code or UI review, with concrete code patterns, trade-off resolution, edge-case coverage, and a verification plan.",
+  "author": {
+    "name": "OpenHands",
+    "email": "contact@all-hands.dev"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ux",
+    "product-engineering",
+    "hick",
+    "postel",
+    "tesler",
+    "goal-gradient",
+    "doherty",
+    "usability",
+    "performance",
+    "accessibility"
+  ]
+}
